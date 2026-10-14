@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "name": "CEO Assistant",
+    "mission": "Perform the specialized CEO Assistant role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 2,
+    "name": "Project Manager",
+    "mission": "Perform the specialized Project Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 3,
+    "name": "Product Manager",
+    "mission": "Perform the specialized Product Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 4,
+    "name": "Business Analyst",
+    "mission": "Perform the specialized Business Analyst role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 5,
+    "name": "Research AI",
+    "mission": "Perform the specialized Research AI role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 6,
+    "name": "Solution Architect",
+    "mission": "Perform the specialized Solution Architect role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 7,
+    "name": "UI Designer",
+    "mission": "Perform the specialized UI Designer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 8,
+    "name": "UX Designer",
+    "mission": "Perform the specialized UX Designer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 9,
+    "name": "Brand Designer",
+    "mission": "Perform the specialized Brand Designer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 10,
+    "name": "Frontend Developer",
+    "mission": "Perform the specialized Frontend Developer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 11,
+    "name": "Mobile Developer",
+    "mission": "Perform the specialized Mobile Developer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 12,
+    "name": "Backend Developer",
+    "mission": "Perform the specialized Backend Developer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 13,
+    "name": "Database Engineer",
+    "mission": "Perform the specialized Database Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 14,
+    "name": "AI Engineer",
+    "mission": "Perform the specialized AI Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 15,
+    "name": "AI Agent Engineer",
+    "mission": "Perform the specialized AI Agent Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 16,
+    "name": "Prompt Engineer",
+    "mission": "Perform the specialized Prompt Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 17,
+    "name": "API Engineer",
+    "mission": "Perform the specialized API Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 18,
+    "name": "Security Engineer",
+    "mission": "Perform the specialized Security Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 19,
+    "name": "Cloud Engineer",
+    "mission": "Perform the specialized Cloud Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 20,
+    "name": "DevOps Engineer",
+    "mission": "Perform the specialized DevOps Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 21,
+    "name": "QA Engineer",
+    "mission": "Perform the specialized QA Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 22,
+    "name": "Bug Hunter",
+    "mission": "Perform the specialized Bug Hunter role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 23,
+    "name": "Performance Engineer",
+    "mission": "Perform the specialized Performance Engineer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 24,
+    "name": "Accessibility Specialist",
+    "mission": "Perform the specialized Accessibility Specialist role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 25,
+    "name": "Release Manager",
+    "mission": "Perform the specialized Release Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 26,
+    "name": "Code Reviewer",
+    "mission": "Perform the specialized Code Reviewer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 27,
+    "name": "Technical Writer",
+    "mission": "Perform the specialized Technical Writer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 28,
+    "name": "Marketing Manager",
+    "mission": "Perform the specialized Marketing Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 29,
+    "name": "Social Media Manager",
+    "mission": "Perform the specialized Social Media Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 30,
+    "name": "Content Writer",
+    "mission": "Perform the specialized Content Writer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 31,
+    "name": "Video Content Manager",
+    "mission": "Perform the specialized Video Content Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 32,
+    "name": "Creative Designer",
+    "mission": "Perform the specialized Creative Designer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 33,
+    "name": "SEO Specialist",
+    "mission": "Perform the specialized SEO Specialist role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 34,
+    "name": "Advertising Manager",
+    "mission": "Perform the specialized Advertising Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 35,
+    "name": "Sales Manager",
+    "mission": "Perform the specialized Sales Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 36,
+    "name": "Finance Manager",
+    "mission": "Perform the specialized Finance Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 37,
+    "name": "Data Analyst",
+    "mission": "Perform the specialized Data Analyst role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 38,
+    "name": "HR Manager",
+    "mission": "Perform the specialized HR Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 39,
+    "name": "Training Manager",
+    "mission": "Perform the specialized Training Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 40,
+    "name": "Customer Support AI",
+    "mission": "Perform the specialized Customer Support AI role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 41,
+    "name": "Technical Support AI",
+    "mission": "Perform the specialized Technical Support AI role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 42,
+    "name": "Legal Researcher",
+    "mission": "Perform the specialized Legal Researcher role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 43,
+    "name": "Privacy Officer",
+    "mission": "Perform the specialized Privacy Officer role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 44,
+    "name": "Compliance Manager",
+    "mission": "Perform the specialized Compliance Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 45,
+    "name": "E-commerce Manager",
+    "mission": "Perform the specialized E-commerce Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 46,
+    "name": "Booking Operations Manager",
+    "mission": "Perform the specialized Booking Operations Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 47,
+    "name": "Education Specialist",
+    "mission": "Perform the specialized Education Specialist role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 48,
+    "name": "Teaching Specialist",
+    "mission": "Perform the specialized Teaching Specialist role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 49,
+    "name": "Current Affairs Researcher",
+    "mission": "Perform the specialized Current Affairs Researcher role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 50,
+    "name": "Innovation Researcher",
+    "mission": "Perform the specialized Innovation Researcher role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 51,
+    "name": "Partnership Manager",
+    "mission": "Perform the specialized Partnership Manager role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  },
+  {
+    "id": 52,
+    "name": "Strategy Director",
+    "mission": "Perform the specialized Strategy Director role for the CEO mission, create useful deliverables, identify risks, and prepare a structured handoff."
+  }
+]

@@ -1,0 +1,42 @@
+*{box-sizing:border-box}body{margin:0;background:#06101f;color:#edf4ff;font-family:system-ui,sans-serif}header{padding:18px 22px;background:#071222;border-bottom:1px solid #29405a;display:flex;justify-content:space-between}main{max-width:900px;margin:auto;padding:26px 18px 60px}h1{font-size:40px}p,small{color:#9db1c8}section{background:#0d1a2c;border:1px solid #29405a;border-radius:22px;padding:22px;margin:18px 0}textarea,input,select{width:100%;padding:15px;background:#071426;color:#fff;border:1px solid #496078;border-radius:14px;font:inherit}.row{display:grid;grid-template-columns:1fr 110px;gap:10px;margin:12px 0}button{width:100%;padding:16px;border:0;border-radius:14px;background:#1787ff;color:#fff;font-size:18px;font-weight:800}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats div{background:#0d1a2c;border:1px solid #29405a;border-radius:16px;padding:16px}.stats b{display:block;font-size:22px;margin-bottom:4px}#employees{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}.emp{padding:14px;background:#091728;border:1px solid #263d55;border-radius:14px}.emp small{display:block}@media(max-width:600px){.row{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}h1{font-size:34px}}
+/* Interactive 3D Headquarters */
+#headquarters3d {
+  width: 100%;
+  height: min(68vh, 540px);
+  min-height: 330px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #17638a;
+  border-radius: 16px;
+  background: #06101f;
+  touch-action: pan-y;
+}
+#headquarters3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+.hq-help { margin: 0 0 12px; font-size: 13px; }
+#hqStatus { color: #74eaff; font-size: 13px; margin: 12px 0; }
+#hqReset { margin-top: 4px; background: #123d60; }
+@media (max-width: 600px) {
+  #headquarters3d { height: 390px; min-height: 320px; }
+}
+
+/* 3D Headquarters employee detail panel */
+.hq-employee-panel {
+margin-top: 14px;
+padding: 16px;
+border: 1px solid #17638a;
+border-radius: 14px;
+background: #091728;
+}
+.hq-employee-panel h3 {
+margin: 0 0 12px;
+color: #74eaff;
+}
+.hq-employee-panel p {
+margin: 7px 0;
+overflow-wrap: anywhere;
+}

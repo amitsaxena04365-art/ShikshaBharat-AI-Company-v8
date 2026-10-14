@@ -1,0 +1,23 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ShikshaBharat AI Company v8</title><link rel="stylesheet" href="/style.css"></head><body><header><b>ShikshaBharat AI Company</b><span>v8 • 52 AI Employees</span></header><main><h1>CEO Command Center</h1><p>CEO mission → AI employees → structured handoffs → workspace</p><section id="headquartersSection"><h2>🏢 3D AI Headquarters</h2><p class="hq-help">Drag to rotate · Pinch or scroll to zoom</p><div id="headquarters3d" aria-label="Interactive 3D headquarters"></div><div id="hqStatus" role="status">3D scene loading…</div><button id="hqReset" type="button">Reset camera</button>
+
+<div class="hq-employee-panel">
+  <label for="hqFloorFilter">🏢 विभाग / फ्लोर चुनें</label>
+  <select id="hqFloorFilter">
+    <option value="all">सभी फ्लोर — 52 कर्मचारी</option>
+    <option value="6">फ्लोर 7 — Leadership &amp; Strategy</option>
+    <option value="5">फ्लोर 6 — Engineering &amp; AI</option>
+    <option value="4">फ्लोर 5 — Platform &amp; Quality</option>
+    <option value="3">फ्लोर 4 — Research &amp; Education</option>
+    <option value="2">फ्लोर 3 — Design &amp; Marketing</option>
+    <option value="1">फ्लोर 2 — Business &amp; Support</option>
+    <option value="0">फ्लोर 1 — Planning, Data &amp; Compliance</option>
+  </select>
+</div>
+
+<div id="employeeDetailPanel" class="hq-employee-panel" aria-live="polite">
+  <h3>👤 AI Employee Details</h3>
+  <p id="hqEmployeeName">3D में किसी कर्मचारी के मार्कर को चुनें।</p>
+  <p id="hqEmployeeRole">पद: —</p>
+  <p id="hqEmployeeDepartment">विभाग: —</p>
+  <p id="hqEmployeeId">Employee ID: —</p>
+</div></section><div id="modeBadge">● DEMO MODE</div><section><h2>CEO आदेश</h2><textarea id="mission" placeholder="अपना CEO आदेश लिखें..."></textarea><div class="row"><select id="mode"><option value="demo">DEMO — free</option><option value="live">LIVE — real model</option></select><input id="limit" type="number" min="1" max="52" value="5"></div><button id="start">🚀 AI Company शुरू करें</button><small>LIVE में local .env चाहिए; API key chat में कभी साझा न करें।</small></section><div class="stats"><div><b id="status">Ready</b>Status</div><div><b id="count">0/0</b>Employees</div><div><b id="artifacts">0</b>Artifacts</div></div><section><h2>Live Events</h2><div id="events">अभी कोई run नहीं हुआ।</div></section><section><h2>AI Employees (52)</h2><input id="search" placeholder="Employee खोजें..."><div id="employees"></div></section></main><script src="/app.js"></script><script type="module" src="/headquarters.js"></script></body></html>

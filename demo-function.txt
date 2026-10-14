@@ -1,0 +1,33 @@
+function demo(e,m,p){
+ const role=e.name;
+ const mission=String(m||"").trim();
+ const task={
+ "CEO Assistant":"Summarize the CEO mission, define success criteria, list priorities, and prepare a decision brief.",
+ "Project Manager":"Break the mission into phases, tasks, dependencies, milestones, and acceptance criteria.",
+ "Product Manager":"Define target users, user problems, MVP scope, core features, and measurable product outcomes.",
+ "Business Analyst":"List requirements, assumptions, user stories, constraints, and open questions.",
+ "Research AI":"Create a research checklist, identify claims that need sources, and distinguish unknowns from facts.",
+ "Solution Architect":"Propose system components, data flow, integration boundaries, and architecture trade-offs.",
+ "UI Designer":"Specify page layout, visual hierarchy, component states, and responsive design requirements.",
+ "UX Designer":"Map user journeys, navigation, accessibility needs, and usability checks.",
+ "Brand Designer":"Define brand tone, naming consistency, visual principles, and brand assets needed.",
+ "Frontend Developer":"Create an implementation plan for pages, reusable components, state, loading/error states, and responsive behavior.",
+ "Mobile Developer":"Plan mobile layouts, touch interactions, device testing, and app-specific requirements.",
+ "Backend Developer":"Define API endpoints, validation, error handling, and service responsibilities.",
+ "Database Engineer":"Propose entities, relationships, indexes, validation rules, and data-retention needs.",
+ "AI Engineer":"Define AI use cases, model inputs/outputs, evaluation criteria, and fallback behavior.",
+ "AI Agent Engineer":"Define agent responsibilities, handoffs, tool boundaries, and failure recovery.",
+ "Prompt Engineer":"Draft role-specific prompt requirements, output format, and prompt evaluation cases.",
+ "API Engineer":"List API contracts, request/response shapes, authentication needs, and integration tests.",
+ "Security Engineer":"Review trust boundaries, secrets handling, input validation, and security tests.",
+ "QA Engineer":"Create functional test cases, expected results, and regression checks.",
+ "Bug Hunter":"List likely failure cases and reproducible tests; do not claim bugs were executed or found.",
+ "Code Reviewer":"Define review checklist for correctness, maintainability, security, and test coverage.",
+ "Technical Writer":"Outline setup instructions, user documentation, and troubleshooting guidance.",
+ "Education Specialist":"Define learner groups, curriculum areas, learning goals, and content quality checks.",
+ "Teaching Specialist":"Plan lessons, examples, practice questions, feedback, and learning-progress checks.",
+ "Strategy Director":"Prioritize outcomes, dependencies, risks, and the next three actionable steps."
+ };
+ const deliverable=task[role]||`Define the ${role} team's responsibilities, concrete deliverables, dependencies, and review checklist.`;
+ return `SUMMARY\n${role} prepared a role-specific planning draft for the CEO mission.\nCEO MISSION\n${mission}\nROLE TASK\n${deliverable}\nDECISIONS\nTreat this as a proposal; verify assumptions before implementation.\nDELIVERABLES\n1. Role-specific plan: ${deliverable}\n2. Required input: current project files and acceptance criteria.\n3. Handoff: provide findings, unresolved questions, and a review checklist to the next role.\nPREVIOUS TEAM CONTEXT\n${String(p||"No previous handoff supplied.").slice(-800)}\nRISKS\nDEMO only: no AI model call, external research, code execution, file modification, or publishing occurred. Validate the plan against the real project.\nNEXT_HANDOFF\nPass the plan, dependencies, open questions, and acceptance criteria to the next employee.`;
+}
