@@ -22,3 +22,8 @@ backup-*/
 *.before-*
 npm-debug.log*
 .DS_Store
+
+.admin-token
+
+# Keep local safety backups out of Git
+backups/

@@ -198,7 +198,7 @@ if (host) {
     beacon.position.set(0, 9.7, 0);
     scene.add(beacon);
 
-    // 52 visible employee markers around the building
+    // Employee markers for the loaded company profiles
     const markers = [];
     const markerGeometry = new THREE.SphereGeometry(0.13, 12, 12);
     const markerMaterial = new THREE.MeshStandardMaterial({
@@ -209,8 +209,8 @@ if (host) {
       roughness: 0.25
     });
 
-    for (let i = 0; i < 52; i++) {
-      const angle = (i / 52) * Math.PI * 2;
+    for (let i = 0; i < 552; i++) {
+      const angle = (i / 552) * Math.PI * 2;
       const radius = 6.1 + (i % 3) * 0.3;
       const y = 0.7 + (i % 7) * 1.08;
       const marker = new THREE.Mesh(markerGeometry, markerMaterial);
@@ -255,12 +255,13 @@ if (host) {
     const raycaster = new THREE.Raycaster();
     const pointer = new THREE.Vector2();
 
-    fetch("/api/employees")
+    fetch("/api/employees/all")
       .then(response => {
         if (!response.ok) throw new Error("Employee API returned " + response.status);
         return response.json();
       })
-      .then(employees => {
+      .then(data => {
+        const employees = Array.isArray(data) ? data : data.employees;
         if (!Array.isArray(employees)) throw new Error("Employee data is not a list");
 
         employees.forEach(employee => {
@@ -274,7 +275,7 @@ if (host) {
             return;
           }
 
-          const info = getEmployeeDepartment(employee.name || "");
+          const info = getEmployeeDepartment(employee.name || "", employee.department || "");
           entry.mesh.userData.employee = employee;
           entry.mesh.userData.department = info.department;
           entry.mesh.userData.floor = info.floor;
@@ -327,7 +328,7 @@ if (host) {
       const employee = hits[0].object.userData.employee;
       if (!employee) return;
 
-      const info = getEmployeeDepartment(employee.name || "");
+      const info = getEmployeeDepartment(employee.name || "", employee.department || "");
       const fields = {
         hqEmployeeName: employee.name || "Unnamed employee",
         hqEmployeeRole: "पद: " + (employee.mission || employee.role || "विशेष AI कर्मचारी"),
@@ -400,9 +401,6 @@ if (host) {
     }
 
     animate();
-    if (status) {
-      status.textContent = "3D scene loaded · 52 employee markers";
-    }
   } catch (error) {
     console.error("Headquarters 3D error:", error);
     if (status) status.textContent = "3D error: " + error.message;

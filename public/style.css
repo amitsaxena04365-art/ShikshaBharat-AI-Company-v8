@@ -40,3 +40,201 @@ color: #74eaff;
 margin: 7px 0;
 overflow-wrap: anywhere;
 }
+
+/* AI Service Hub */
+#serviceHub {
+  margin-top: 24px;
+  border: 1px solid #17638a;
+  border-radius: 16px;
+  padding: 16px;
+  background: #091728;
+}
+
+#serviceHub h2 {
+  color: #74eaff;
+}
+
+#serviceSearch,
+#serviceCategory {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 8px 0;
+}
+
+#refreshServices {
+  margin: 8px 0 14px;
+  background: #123d60;
+}
+
+#serviceStatus {
+  color: #74eaff;
+  font-size: 14px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+#serviceList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.service-card {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #17638a;
+  border-radius: 12px;
+  background: #06101f;
+  overflow-wrap: anywhere;
+}
+
+.service-card h3 {
+  margin: 0 0 10px;
+  color: #74eaff;
+}
+
+.service-card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.service-card small {
+  color: #a8c8dc;
+}
+
+#serviceHub button:disabled {
+  opacity: 0.6;
+}
+
+/* AI Service Hub */
+#serviceHub {
+  margin-top: 24px;
+  border: 1px solid #17638a;
+  border-radius: 16px;
+  padding: 16px;
+  background: #091728;
+}
+
+#serviceHub h2 {
+  color: #74eaff;
+}
+
+#serviceSearch,
+#serviceCategory {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 8px 0;
+}
+
+#refreshServices {
+  margin: 8px 0 14px;
+  background: #123d60;
+}
+
+#serviceStatus {
+  color: #74eaff;
+  font-size: 14px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+#serviceList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.service-card {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #17638a;
+  border-radius: 12px;
+  background: #06101f;
+  overflow-wrap: anywhere;
+}
+
+.service-card h3 {
+  margin: 0 0 10px;
+  color: #74eaff;
+}
+
+.service-card p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.service-card small {
+  color: #a8c8dc;
+}
+
+#serviceHub button:disabled {
+  opacity: 0.6;
+}
+
+
+/* SELF_IMPROVEMENT_PLANNER_UI_V1 */
+#selfImprovementSection .improvement-task {
+  border: 1px solid #8886;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+#selfImprovementSection .improvement-task h3 {
+  margin-top: 0;
+}
+#selfImprovementSection button:disabled {
+  opacity: 0.65;
+}
+
+
+/* CAPABILITY_DISCOVERY_UI_V1 */
+#capabilityDiscovery {
+  margin-top: 24px;
+  border: 1px solid #17638a;
+  border-radius: 16px;
+  padding: 16px;
+  background: #091728;
+}
+#capabilityDiscovery h2,
+#capabilityDiscovery h3 {
+  color: #74eaff;
+}
+#capabilityDiscovery input,
+#capabilityDiscovery textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 8px 0;
+}
+#capabilityDiscovery textarea {
+  min-height: 80px;
+}
+#capabilityDiscovery button {
+  margin: 8px 6px 8px 0;
+}
+#capabilityDiscovery button:disabled {
+  opacity: 0.6;
+}
+#capabilitySearchStatus,
+#capabilityCandidateStatus {
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.capability-card {
+  min-width: 0;
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid #17638a;
+  border-radius: 12px;
+  background: #06101f;
+  overflow-wrap: anywhere;
+}
+.capability-card h4 {
+  margin: 0 0 8px;
+  color: #74eaff;
+}
+.capability-card a {
+  overflow-wrap: anywhere;
+}

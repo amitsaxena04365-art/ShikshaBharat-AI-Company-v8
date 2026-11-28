@@ -1,9 +1,29 @@
-<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ShikshaBharat AI Company v8</title><link rel="stylesheet" href="/style.css"></head><body><header><b>ShikshaBharat AI Company</b><span>v8 • 52 AI Employees</span></header><main><h1>CEO Command Center</h1><p>CEO mission → AI employees → structured handoffs → workspace</p><section id="headquartersSection"><h2>🏢 3D AI Headquarters</h2><p class="hq-help">Drag to rotate · Pinch or scroll to zoom</p><div id="headquarters3d" aria-label="Interactive 3D headquarters"></div><div id="hqStatus" role="status">3D scene loading…</div><button id="hqReset" type="button">Reset camera</button>
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ShikshaBharat AI Company v8</title><link rel="stylesheet" href="/style.css">
+<style>
+  #improvementCycleList h4 {
+    margin: 14px 0 8px;
+    font-size: 1rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  #improvementCycleList button {
+    display: block;
+    width: 100%;
+    margin: 6px 0;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    line-height: 1.35;
+    text-align: left;
+    overflow-wrap: anywhere;
+    border-radius: 10px;
+  }
+</style>
+</head><body><header><b>ShikshaBharat AI Company</b><span>v8 • 552 AI Employees</span></header><main><h1>CEO Command Center</h1><p>CEO mission → AI employees → structured handoffs → workspace</p><section id="headquartersSection"><h2>🏢 3D AI Headquarters</h2><p class="hq-help">Drag to rotate · Pinch or scroll to zoom</p><div id="headquarters3d" aria-label="Interactive 3D headquarters"></div><div id="hqStatus" role="status">3D scene loading…</div><button id="hqReset" type="button">Reset camera</button>
 
 <div class="hq-employee-panel">
   <label for="hqFloorFilter">🏢 विभाग / फ्लोर चुनें</label>
   <select id="hqFloorFilter">
-    <option value="all">सभी फ्लोर — 52 कर्मचारी</option>
+    <option value="all">सभी फ्लोर — 552 कर्मचारी</option>
     <option value="6">फ्लोर 7 — Leadership &amp; Strategy</option>
     <option value="5">फ्लोर 6 — Engineering &amp; AI</option>
     <option value="4">फ्लोर 5 — Platform &amp; Quality</option>
@@ -20,4 +40,109 @@
   <p id="hqEmployeeRole">पद: —</p>
   <p id="hqEmployeeDepartment">विभाग: —</p>
   <p id="hqEmployeeId">Employee ID: —</p>
-</div></section><div id="modeBadge">● DEMO MODE</div><section><h2>CEO आदेश</h2><textarea id="mission" placeholder="अपना CEO आदेश लिखें..."></textarea><div class="row"><select id="mode"><option value="demo">DEMO — free</option><option value="live">LIVE — real model</option></select><input id="limit" type="number" min="1" max="52" value="5"></div><button id="start">🚀 AI Company शुरू करें</button><small>LIVE में local .env चाहिए; API key chat में कभी साझा न करें।</small></section><div class="stats"><div><b id="status">Ready</b>Status</div><div><b id="count">0/0</b>Employees</div><div><b id="artifacts">0</b>Artifacts</div></div><section><h2>Live Events</h2><div id="events">अभी कोई run नहीं हुआ।</div></section><section><h2>AI Employees (52)</h2><input id="search" placeholder="Employee खोजें..."><div id="employees"></div></section></main><script src="/app.js"></script><script type="module" src="/headquarters.js"></script></body></html>
+</div></section><div id="modeBadge">● DEMO MODE</div><section><h2>Admin सुरक्षा</h2><input id="adminToken" type="password" autocomplete="current-password" placeholder="Admin Token डालें" spellcheck="false"><small>Token निजी रखें। इसे किसी के साथ साझा न करें।</small></section><section><h2>CEO आदेश</h2><textarea id="mission" placeholder="अपना CEO आदेश लिखें..."></textarea><div class="row"><select id="mode"><option value="demo">DEMO — free</option><option value="live">LIVE — real model</option></select><input id="limit" type="number" min="1" max="52" value="5"></div><button id="start">🚀 AI Company शुरू करें</button><small>LIVE में local .env चाहिए; API key chat में कभी साझा न करें।</small></section><div class="stats"><div><b id="status">Ready</b>Status</div><div><b id="count">0/0</b>Employees</div><div><b id="artifacts">0</b>Artifacts</div></div><section><h2>Live Events</h2><div id="events">अभी कोई run नहीं हुआ।</div></section>
+
+
+<section id="mastermindDashboard">
+  <h2>🏗️ Mastermind Project Builder</h2>
+  <p>CEO mission से project files बनाने तक का सुरक्षित workflow। हर चरण अलग से शुरू होगा। Human approval अनिवार्य है।</p>
+
+  <form id="mastermindMissionForm">
+    <textarea id="mastermindMissionInput" maxlength="5000"
+      placeholder="उदाहरण: एक responsive school management web app बनाओ..." required></textarea>
+    <button id="mastermindCreateMission" type="submit">नया Mission बनाएँ</button>
+  </form>
+
+  <button id="mastermindRefresh" type="button">🔄 Missions Refresh करें</button>
+  <div id="mastermindStatus" role="status">Mission देखने के लिए Admin Token डालकर Refresh दबाएँ।</div>
+  <div id="mastermindMissionList"></div>
+
+  <hr>
+  <h3>Project Builder Result</h3>
+  <p>Generated files workspace में save होंगी। Generated code अपने-आप run, test या deploy नहीं होगा।</p>
+  <div id="mastermindProjectResult" aria-live="polite"></div>
+</section>
+
+<section id="runHistorySection">
+  <h2>📚 Run History</h2>
+  <p>पिछले Demo और Live runs का रिकॉर्ड देखें। Demo रिकॉर्ड वास्तविक AI execution नहीं दर्शाता।</p>
+  <button id="refreshRunHistory" type="button">🔄 Run History Refresh करें</button>
+  <div id="runHistoryStatus" role="status">History देखने के लिए Admin Token डालकर Refresh दबाएँ।</div>
+  <div id="runHistoryList"></div>
+  <div id="runHistoryDetail" aria-live="polite"></div>
+</section>
+
+<section id="selfImprovementSection">
+  <h2>🧠 Self-Improvement Plan</h2>
+  <p>कंपनी की कमियाँ और सुझाए गए सुधार देखें। यहाँ कोई बदलाव अपने-आप लागू नहीं होगा।</p>
+  <button id="loadImprovementPlan" type="button">🔍 सुधारों की योजना देखें</button>
+  <div id="improvementPlanStatus" role="status">योजना देखने के लिए बटन दबाएँ।</div>
+  <div id="improvementPlanSummary"></div>
+  <div id="improvementPlanTasks"></div>
+
+  <hr>
+  <h3>🔁 Self-Improvement Cycle</h3>
+  <p>Cycle audit और plan save करेगा। Trusted tests अलग से चलेंगे। कोई code अपने-आप लागू नहीं होगा।</p>
+  <input id="improvementCycleGoal" maxlength="500"
+    placeholder="लक्ष्य: जैसे regression tests और सुरक्षा जाँच बेहतर करें">
+  <button id="startImprovementCycle" type="button">Cycle शुरू करें</button>
+  <button id="runImprovementCycleTests" type="button" disabled>Trusted tests चलाएँ</button>
+  <button id="refreshImprovementCycles" type="button">Cycles Refresh करें</button>
+  <div id="improvementCycleStatus" role="status">कोई cycle चुना नहीं गया।</div>
+  <div id="improvementCycleList"></div>
+</section>
+
+
+<section id="capabilityDiscovery">
+  <h2>🧩 Capability Discovery & Review</h2>
+  <p>GitHub पर सार्वजनिक repositories खोजें और संभावित capabilities को review के लिए दर्ज करें। यहाँ code download, install या execute नहीं होगा।</p>
+
+  <form id="capabilitySearchForm">
+    <input id="capabilitySearchQuery" type="search" minlength="3" maxlength="100"
+      placeholder="जैसे image processing API" required>
+    <button id="capabilitySearchButton" type="submit">GitHub पर खोजें</button>
+  </form>
+  <div id="capabilitySearchStatus" role="status"></div>
+  <div id="capabilitySearchResults"></div>
+
+  <hr>
+  <h3>Candidate दर्ज करें</h3>
+  <p>Source URL allowlisted official HTTPS documentation का होना चाहिए।</p>
+  <form id="capabilityCandidateForm">
+    <input id="capabilityCandidateName" maxlength="100" placeholder="Capability का नाम" required>
+    <input id="capabilityCandidateCategory" maxlength="60" placeholder="Category" required>
+    <input id="capabilityCandidateSource" type="url" placeholder="Official HTTPS documentation URL" required>
+    <textarea id="capabilityCandidateReason" maxlength="500" placeholder="यह capability क्यों उपयोगी है?" required></textarea>
+    <button id="capabilityCandidateSubmit" type="submit">Review के लिए दर्ज करें</button>
+  </form>
+  <div id="capabilityCandidateStatus" role="status"></div>
+
+  <hr>
+  <h3>Saved Candidates</h3>
+  <button id="refreshCapabilityCandidates" type="button">Candidates Refresh करें</button>
+  <div id="capabilityCandidateList"></div>
+</section>
+
+<section id="serviceHub">
+  <h2>🧰 AI Service Hub</h2>
+  <p>कंपनी की सेवाएँ, उनकी स्थिति और मुफ्त टूल्स की जानकारी।</p>
+  <input id="serviceSearch" type="search" placeholder="सेवा खोजें...">
+  <select id="serviceCategory">
+    <option value="">सभी Categories</option>
+  </select>
+  <button id="refreshServices" type="button">🔄 सेवाएँ Refresh करें</button>
+  <div id="serviceStatus" role="status">सेवाएँ लोड हो रही हैं...</div>
+  <div id="serviceList"></div>
+
+  <hr>
+  <h3>🔎 Wikipedia Research</h3>
+  <p>सार्वजनिक जानकारी खोजें। परिणाम Wikipedia से आएँगे।</p>
+  <form id="wikiForm">
+    <input id="wikiSearch" type="search" maxlength="120"
+      placeholder="जैसे Artificial Intelligence" required>
+    <button id="wikiButton" type="submit">खोजें</button>
+  </form>
+  <div id="wikiStatus" role="status"></div>
+  <div id="wikiResults"></div>
+</section>
+<section><h2>AI Employees (52)</h2><input id="search" placeholder="Employee खोजें..."><div id="employees"></div></section></main><script src="/app.js"></script><script src="/capabilities.js"></script><script type="module" src="/headquarters.js"></script></body></html>
