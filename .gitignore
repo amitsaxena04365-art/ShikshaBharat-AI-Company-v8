@@ -27,3 +27,17 @@ npm-debug.log*
 
 # Keep local safety backups out of Git
 backups/
+
+# Local runtime state (never commit live user/project data)
+data/approvals.json
+data/capabilities.json
+data/capability-candidates.json
+data/generated-employees.json
+data/missions.json
+data/run-history.json
+data/self-improvement-cycles.json
+data/services.json
+
+# Local test output and temporary recovery artifacts
+*.log
+*.pre-retry-safe
